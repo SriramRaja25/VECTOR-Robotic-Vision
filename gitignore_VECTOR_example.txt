@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+data/raw/
+data/split/
+experiments/*.pt
+experiments/*.joblib
+*.log

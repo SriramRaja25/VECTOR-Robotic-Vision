@@ -1,0 +1,13 @@
+{
+  "unit": "milliseconds",
+  "includes": "disk image load, preprocessing and inference",
+  "model_hardware": {
+    "cnn": "cuda",
+    "baseline": "CPU"
+  },
+  "samples": 100,
+  "cnn_median_ms": 14.82019999991735,
+  "baseline_median_ms": 2.38829999995005,
+  "cnn_p90_ms": 17.126359999997476,
+  "baseline_p90_ms": 3.009800000074847
+}

@@ -1,0 +1,38 @@
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datasets - do not upload thousands of images
+data/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.zip
+
+# Videos
+*.mp4
+*.mov
+
+# Model formats generally excluded
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Explicitly include VECTOR trained model
+!experiments/cnn/best_cnn.pt
+
+# Operating system
+.DS_Store
+Thumbs.db

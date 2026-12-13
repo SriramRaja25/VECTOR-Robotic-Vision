@@ -1,0 +1,9 @@
+# Dataset exploration / evaluation utilities only.
+# PyTorch is installed separately after checking the compute platform.
+numpy
+pandas
+matplotlib
+pillow
+scikit-learn
+opencv-python
+jupyter
